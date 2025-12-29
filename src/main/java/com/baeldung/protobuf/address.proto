@@ -1,0 +1,8 @@
+syntax = "proto2";
+
+option java_outer_classname = "AddressBookProtos";
+
+message Greet {
+   required string greeting = 1;
+   required string username = 2;
+}
